@@ -1,0 +1,69 @@
+syntax = "proto3";
+
+package banking;
+
+import "google/protobuf/timestamp.proto";
+
+// Account Management Service
+service AccountManagement {
+  rpc GetBalance (BalanceRequest) returns (BalanceResponse) {}
+  rpc UpdateBalance (UpdateBalanceRequest) returns (UpdateBalanceResponse) {}
+}
+
+// Transaction Service
+service TransactionService {
+  rpc InitiateTransfer (TransferRequest) returns (TransferResponse) {}
+  rpc GetTransactionHistory (TransactionHistoryRequest) returns (TransactionHistoryResponse) {}
+}
+
+// Messages for AccountManagement
+message BalanceRequest {
+  string user_id = 1;
+}
+
+message BalanceResponse {
+  string user_id = 1;
+  double balance = 2;
+}
+
+message UpdateBalanceRequest {
+  string user_id = 1;
+  double new_balance = 2;
+}
+
+message UpdateBalanceResponse {
+  string user_id = 1;
+  double balance = 2;
+}
+
+// Messages for Transactions
+message TransferRequest {
+  string from_user_id = 1;
+  string to_user_id = 2;
+  double amount = 3;
+  string memo = 4;
+}
+
+message TransferResponse {
+  string transaction_id = 1;
+  bool success = 2;
+  string message = 3;
+}
+
+message Transaction {
+  string transaction_id = 1;
+  string from_user_id = 2;
+  string to_user_id = 3;
+  double amount = 4;
+  string memo = 5;
+  google.protobuf.Timestamp timestamp = 6;
+}
+
+message TransactionHistoryRequest {
+  string user_id = 1;
+  int32 limit = 2; // optional, 0 or negative means all
+}
+
+message TransactionHistoryResponse {
+  repeated Transaction transactions = 1;
+}

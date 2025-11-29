@@ -1,0 +1,61 @@
+<svg viewBox="0 0 500 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .logo-text { 
+        font-family: 'Playfair Display', 'Didot', 'Bodoni MT', Georgia, serif;
+        fill: #2c2c2c;
+      }
+      .logo-main { 
+        font-size: 56px; 
+        letter-spacing: 0.15em;
+        font-weight: 400;
+      }
+      .logo-sub { 
+        font-size: 16px; 
+        letter-spacing: 0.35em;
+        font-weight: 300;
+      }
+      .logo-line {
+        stroke: #2c2c2c;
+        stroke-width: 0.5;
+      }
+      .logo-flower {
+        fill: none;
+        stroke: #2c2c2c;
+        stroke-width: 1.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+
+  <text x="250" y="70" text-anchor="middle" class="logo-text logo-main">
+    Villa Iole
+  </text>
+
+  <g transform="translate(250, 110)">
+    <circle cx="0" cy="0" r="6" class="logo-flower" stroke-width="1" />
+    <ellipse cx="0" cy="-15" rx="5" ry="10" class="logo-flower" fill="#2c2c2c" fill-opacity="0.1" />
+    <ellipse cx="10.6" cy="-10.6" rx="5" ry="10" class="logo-flower" fill="#2c2c2c" fill-opacity="0.1" transform="rotate(45 10.6 -10.6)" />
+    <ellipse cx="15" cy="0" rx="5" ry="10" class="logo-flower" fill="#2c2c2c" fill-opacity="0.1" transform="rotate(90 15 0)" />
+    <ellipse cx="10.6" cy="10.6" rx="5" ry="10" class="logo-flower" fill="#2c2c2c" fill-opacity="0.1" transform="rotate(135 10.6 10.6)" />
+    <ellipse cx="0" cy="15" rx="5" ry="10" class="logo-flower" fill="#2c2c2c" fill-opacity="0.1" transform="rotate(180 0 15)" />
+    <ellipse cx="-10.6" cy="10.6" rx="5" ry="10" class="logo-flower" fill="#2c2c2c" fill-opacity="0.1" transform="rotate(225 -10.6 10.6)" />
+    <ellipse cx="-15" cy="0" rx="5" ry="10" class="logo-flower" fill="#2c2c2c" fill-opacity="0.1" transform="rotate(270 -15 0)" />
+    <ellipse cx="-10.6" cy="-10.6" rx="5" ry="10" class="logo-flower" fill="#2c2c2c" fill-opacity="0.1" transform="rotate(315 -10.6 -10.6)" />
+    <path d="M -25 0 Q -30 -5, -35 0 Q -30 5, -25 0" class="logo-flower" fill="#2c2c2c" fill-opacity="0.1" />
+    <path d="M 25 0 Q 30 -5, 35 0 Q 30 5, 25 0" class="logo-flower" fill="#2c2c2c" fill-opacity="0.1" />
+    <line x1="-25" y1="0" x2="-40" y2="0" class="logo-line" />
+    <line x1="25" y1="0" x2="40" y2="0" class="logo-line" />
+  </g>
+
+  <line x1="80" y1="110" x2="190" y2="110" class="logo-line" />
+  <line x1="310" y1="110" x2="420" y2="110" class="logo-line" />
+
+  <text x="250" y="150" text-anchor="middle" class="logo-text logo-sub">
+    BOUTIQUE HOTEL
+  </text>
+  
+  <circle cx="195" cy="110" r="1.5" fill="#2c2c2c" />
+  <circle cx="305" cy="110" r="1.5" fill="#2c2c2c" />
+</svg>

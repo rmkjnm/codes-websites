@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student ID Card Application</title>
+    <script src="StudentApp.js" defer></script>
+    <style>
+        #retrieveSection { display: none; }
+    </style>
+</head>
+<body>
+    <div id="applicationSection">
+        <h1>Student ID Card Application</h1>
+        <h2>2023EBCS451</h2>
+        <form id="studentForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="text" id="dob" name="dob" placeholder="dd/mm/yyyy" required><br><br>
+
+            <label for="age">Age:</label>
+            <input type="text" id="age" name="age" readonly><br><br>
+
+            <label for="mobile">Mobile Number:</label>
+            <input type="text" id="mobile" name="mobile" required><br><br>
+
+            <label for="email">Email ID:</label>
+            <input type="text" id="email" name="email" required><br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+
+    <div id="retrieveSection">
+        <h2>Retrieve Student Data</h2>
+        <label for="retrieveMobile">Mobile Number:</label>
+        <input type="text" id="retrieveMobile" name="retrieveMobile">
+        <button onclick="retrieveCookie()">Retrieve Cookie</button>
+    </div>
+</body>
+</html>
